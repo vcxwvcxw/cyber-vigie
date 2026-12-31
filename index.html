@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#F4F6F5">
+  <title>CyberVigie — Outils de cybersécurité défensive &amp; guides pratiques</title>
+  <meta name="description" content="Boîte à outils 100 % locale (analyseur de mots de passe, hashs SHA, inspecteur JWT, anti-phishing, en-têtes HTTP, audit sécurité & fiches OWASP).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="top-strip">
+    <div class="container top-strip-inner">
+      <span>Traitement <strong>100 % local</strong> dans votre navigateur (WebCrypto API)</span>
+      <span>Aucune donnée envoyée sur un serveur · Usage défensif &amp; éducatif</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <button type="button" class="brand" data-nav="tools">
+        <span class="brand-badge" aria-hidden="true">CV</span>
+        <span>
+          <strong class="brand-name">CyberVigie</strong>
+          <span class="brand-sub">Défense &amp; hygiène numérique</span>
+        </span>
+      </button>
+
+      <nav class="main-nav" aria-label="Navigation principale">
+        <button type="button" class="nav-btn is-active" data-nav="tools">Boîte à outils</button>
+        <button type="button" class="nav-btn" data-nav="guides">Fiches &amp; OWASP</button>
+        <button type="button" class="nav-btn" data-nav="audit">Audit sécurité</button>
+        <button type="button" class="nav-btn" data-nav="urgence">Urgence piratage</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="cyberApp"></main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>CyberVigie</strong> — Référentiel indépendant de cybersécurité défensive.
+        <p style="margin:4px 0 0;color:var(--ink-muted);font-size:13px;">Tous les calculs cryptographiques (mots de passe, empreintes SHA-256/512, JWT, analyse d’URL) s’exécutent localement sur votre appareil.</p>
+      </div>
+      <div style="display:flex;gap:14px;flex-wrap:wrap;">
+        <button type="button" class="link-btn" data-nav="tools">Outils</button>
+        <button type="button" class="link-btn" data-nav="guides">Fiches OWASP</button>
+        <button type="button" class="link-btn" data-nav="audit">Audit perso</button>
+        <button type="button" class="link-btn" data-nav="urgence">Plan d’urgence</button>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data/guides.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
